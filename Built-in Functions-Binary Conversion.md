@@ -1,17 +1,16 @@
-# Built-in Functions -Binary Conversion Using Built-in Functions in Python
+Datatypes-Read and Print a String in Python
+🎯 Aim
+To write a Python program to read a string from the user and then print it.
 
-## 🎯 Aim
-To write a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
-
-## 🧠 Algorithm
-1. Assign the value `16` to a variable `a`.
-2. Use the built-in `bin()` function to convert the number to binary.
-3. Print the result.
-
-## 🧾 Program
-
-Add Code Here
-
-## Output
-
-## Result
+🧠 Algorithm
+Assign a variable named men_stepped_on_the_moon.
+Use input() to read a string from the user and store it in the variable.
+Print the value stored in the variable.
+🧾 Program
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+Output
+Enter a string: Neil Armstrong
+Neil Armstrong
+Result
+Thus, the Python program to read a string from the user and print it was written and executed successfully, and the output was verified.
