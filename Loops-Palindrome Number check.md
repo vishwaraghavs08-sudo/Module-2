@@ -1,22 +1,35 @@
-## Loops in Python: Palindrome Number Checker
+Loops in Python: Palindrome Number Checker
+🎯 Aim
+To write a Python program that checks whether a given number is a palindrome using loops.
 
-## 🎯 Aim
-To write a Python program that checks whether a given number is a **palindrome** using loops.
+🧠 Algorithm
+Get input from the user and assign it to a variable num.
+Assign the value of num to a temporary variable temp.
+Initialize a variable rev to 0 (used to store the reversed number).
+Use a while loop to reverse the digits:
+While temp > 0:
+rev = (10 * rev) + temp % 10
+temp = temp // 10
+After the loop, compare rev with num:
+If equal, print that the number is a palindrome.
+Else, print that it is not a palindrome.
+🧾 Program
+num = int(input("Enter a number: "))
+temp = num
+rev = 0
 
-## 🧠 Algorithm
-1. Get input from the user and assign it to a variable `num`.
-2. Assign the value of `num` to a temporary variable `temp`.
-3. Initialize a variable `rev` to 0 (used to store the reversed number).
-4. Use a `while` loop to reverse the digits:
-   - While `temp > 0`:
-     - `rev = (10 * rev) + temp % 10`
-     - `temp = temp // 10`
-5. After the loop, compare `rev` with `num`:
-   - If equal, print that the number is a palindrome.
-   - Else, print that it is not a palindrome.
+while temp > 0:
+    rev = (10 * rev) + temp % 10
+    temp = temp // 10
 
-## 🧾 Program
-Add code Here
-## Output
-
-## Result
+if rev == num:
+    print(num, "is a palindrome")
+else:
+    print(num, "is not a palindrome")
+Output
+Enter a number: 121
+121 is a palindrome
+Enter a number: 123
+123 is not a palindrome
+Result
+The program reversed the digits of the given number using a while loop and compared the reversed number with the original. For the input 121, the reversed number was 121, so it was identified as a palindrome, and the program was executed successfully.
